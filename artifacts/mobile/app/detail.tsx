@@ -146,7 +146,7 @@ export default function DetailScreen() {
               Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Medium);
               router.push({
                 pathname: "/watch",
-                params: { id, type, season: 1, episode: 1 },
+                params: { id, type, season: 1, episode: 1, title, poster: details.poster_path ?? "" },
               });
             }}
           >
@@ -217,14 +217,14 @@ export default function DetailScreen() {
                       Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
                       router.push({
                         pathname: "/watch",
-                        params: { id, type, season: selectedSeason, episode: ep.episode_number },
+                        params: { id, type, season: selectedSeason, episode: ep.episode_number, title, poster: details.poster_path ?? "" },
                       });
                     }}
                   >
                     <View style={styles.epLeft}>
                       <Pressable
                         style={[styles.playCircle, { backgroundColor: colors.primary }]}
-                        onPress={() => router.push({ pathname: "/watch", params: { id, type, season: selectedSeason, episode: ep.episode_number } })}
+                        onPress={() => router.push({ pathname: "/watch", params: { id, type, season: selectedSeason, episode: ep.episode_number, title, poster: details.poster_path ?? "" } })}
                       >
                         <Feather name="play" size={12} color="#fff" />
                       </Pressable>
