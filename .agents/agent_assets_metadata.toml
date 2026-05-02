@@ -1,0 +1,14 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "zrdvviD-eCH8ql-oCQ2YY"
+uri = "file://artifacts/mobile/assets/images/icon.png"
+type = "image"
+title = "movie app icon"
+
+[[generated]]
+id = "e9jwUJjX9TLPNFkuIDT9M"
+uri = "file://artifacts/mobile/assets/images/splash.png"
+type = "image"
+title = "cinema splash screen"
